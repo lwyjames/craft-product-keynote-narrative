@@ -1,9 +1,8 @@
 interface:
-  display_name: 产品发布叙事与讲解词
-  short_description: 从产品价值组织发布会故事、页面文案与中文口播，并校准时长
-  default_prompt: Use $craft-product-keynote-narrative to turn this feature brief
-    into a Chinese keynote story, slide copy, and speaker notes within the allotted
-    time.
+  display_name: 叙事与文案
+  short_description: 从零散卖点提炼发布主线，逐页完成上屏文案、讲解词与时长校准
+  default_prompt: 请使用 $craft-product-keynote-narrative 从已有卖点提炼发布主线，按需在同一份主稿上写到 L2
+    逐页叙事，给出标题、上屏文案、讲解词、演示重点和时长。
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:

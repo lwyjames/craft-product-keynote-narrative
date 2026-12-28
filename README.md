@@ -1,19 +1,23 @@
-# 产品发布叙事与讲解词
+# 叙事与文案
 
-`craft-product-keynote-narrative` 是用于中文产品发布会的个人技能：把产品功能或已确认的 UX 流程组织成发布叙事、逐页文案、演示节奏和可口播的讲解词，并依据目标时长或实测语速校准。
+原名产品发布叙事与讲解词。技术名为 `craft-product-keynote-narrative`。从几条卖点出发，组织章节，写逐页标题、上屏短句、演示重点和口播，并按同一时间轴校准时长。
 
-## 发布工作流
+## 直接试写
 
-发布需求由用户提供。进入发布工作流时，技能实际创建或更新 `发布叙事.md`。草稿、修订、批准阶段沿用同一文件名，状态和修订记录写在文件内部；只有用户明确批准当前版本，才标记为“批准版”。批准后若修改叙事内容，状态恢复为“修订待确认”。
+> 阅读助手可以把想读的书加入清单，也能把摘录保存在笔记里。请给书单页写三条标题，选一条主推，配一句口播。不要补充其他功能。
 
-独立的方向讨论、标题脑暴或局部讲解词改写，可按请求以简短文字交付。
+独立标题、讲解词、方向讨论、局部改稿和校时可直接进行。正式项目可先做 L1 叙事框架，或从已有框架展开 L2 逐页叙事。只提取讲稿时不改主文档。
 
-## 文件
+| 要解决的问题 | 参考 |
+|---|---|
+| 标题如何取舍 | [审稿优先顺序和六种句式](references/keynote-headlines.md) |
+| 演示与口播如何合并计算 | [时间轴与试读](references/timing-and-delivery.md) |
+| 如何从单句做到逐页主稿 | [实际使用示例](docs/product-keynote-workflow-guide.md) |
 
-- [SKILL.md](SKILL.md)：技能触发条件、叙事方法、交付和审批规则。
-- [references/timing-and-delivery.md](references/timing-and-delivery.md)：实测语速、演示时间与口播时长的校准方法。
-- [agents/openai.yaml](agents/openai.yaml)：技能在界面中的名称与描述。
-- [assets/icon.svg](assets/icon.svg)：技能图标。
-- [产品发布叙事与讲解词 skill 使用说明书](docs/product-keynote-workflow-guide.md)：完整工作流、各 skill 分工、Prompt 示例与交付验收。
+## 使用与兼容
 
-此仓库是技能的公开源码副本。
+保留 [SKILL.md](SKILL.md) 所在的完整目录结构，通过宿主支持的方式加载。下载源码不会自动更新个人版本。基础写作不需要 Python 或其他 Skill。
+
+正式主稿若要使用结构校验和只读视图，请配合支持 launch_master v2、--scope 和 --view 的[内容统筹](https://github.com/lwyjames/presentation-storyboard-governance)。缺少相应组件时仍可交付文字，并注明哪些检查未做。已有《发布叙事.md》沿用原文件和确认范围，勿只因升级而另建正本。新稿可按项目标题命名。
+
+[更新记录](changelog.md)
