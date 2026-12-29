@@ -1,8 +1,41 @@
 # 叙事与文案
 
+用一句产品事实写三条标题，再只缩短主推。
+
+**[下载候选安装包 ZIP](https://github.com/lwyjames/craft-product-keynote-narrative/raw/refs/heads/main/downloads/craft-product-keynote-narrative-20261229-rc1.zip)**　·　**[工作流指导书](docs/product-keynote-workflow-guide.md)**
+
+无需 GitHub 账号。下载后保留完整 ZIP。此包已做离线检查，ChatGPT 和 WorkBuddy 的实际导入均待验证。
+
+### 1　选择你使用的平台
+
+- [ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)　插件（Plugins）→ Skills → 添加（Add）→ 从电脑上传。确认来源可信，按提示选包，查看扫描结果。
+- [WorkBuddy](https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market)　技能 → 添加技能 → 上传技能。导入后在“已安装”里确认已开启。
+
+找不到上传入口，先确认账号权限。若平台不接受这个 ZIP，保留提示和文件名反馈给维护者。不用反复下载或手动改包。
+
+### 2　第一次使用
+
+新开对话，选择「叙事与文案」。若只显示英文，找 `craft-product-keynote-narrative`。发送下面这句，有调用提示时核对名称。
+
+```text
+读者可以把想读的书加入清单。请给出三条中文标题，保留“清单”二字，选出主推，并说明画面要证明什么。
+```
+
+### 3　第一次修改
+
+在同一对话接着发。
+
+```text
+只改主推标题，保留“清单”，控制在 8 个汉字以内。其余两条和演示画面都保留。把改前、改后并排给我。
+```
+
+三条都含“清单”。修改后主推不超过八个汉字，其余两条和画面保留。
+
+## 更多用法和本地运行说明
+
 原名产品发布叙事与讲解词。技术名为 `craft-product-keynote-narrative`。从几条卖点出发，组织章节，写逐页标题、上屏短句、演示重点和口播，并按同一时间轴校准时长。
 
-**[工作流指导书](docs/product-keynote-workflow-guide.md)**　给出一条产品事实，试写标题，再核对一页讲解的时间。
+需要源码时，选 main 分支的 Code → Download ZIP。源码包和上面的单项候选包用途不同。仅阅读指导书或做文字练习，无需配置本地制作工具。
 
 ## 直接试写
 
