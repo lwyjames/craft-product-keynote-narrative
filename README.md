@@ -2,7 +2,7 @@
 
 原名产品发布叙事与讲解词。技术名为 `craft-product-keynote-narrative`。从几条卖点出发，组织章节，写逐页标题、上屏短句、演示重点和口播，并按同一时间轴校准时长。
 
-**[工作流指导书](docs/product-keynote-workflow-guide.md)**　用两条卖点写一页讲稿，改一次标题并核对时长。
+**[工作流指导书](docs/product-keynote-workflow-guide.md)**　给出一条产品事实，试写标题，再核对一页讲解的时间。
 
 ## 直接试写
 
@@ -22,4 +22,4 @@
 
 正式主稿若要使用结构校验和只读视图，请配合支持 launch_master v2、--scope 和 --view 的[内容统筹](https://github.com/lwyjames/presentation-storyboard-governance)。缺少相应组件时仍可交付文字，并注明哪些检查未做。已有《发布叙事.md》沿用原文件和确认范围，勿只因升级而另建正本。新稿可按项目标题命名。
 
-[更新记录](changelog.md) · [发行前指导书核查清单](docs/release-checklist.md)
+[更新记录](changelog.md) · [维护者 · 发行前核查清单](docs/release-checklist.md)

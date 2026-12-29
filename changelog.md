@@ -6,6 +6,7 @@
 
 ### 2026-12-29 · 使用文档
 
+- 指导书仅保留使用者需要准备、提问、选择、修改和验收的步骤。同步[维护者核查标准](docs/release-checklist.md)。
 - [工作流指导书](docs/product-keynote-workflow-guide.md)。补充第一次改标题、审稿顺序、六种句式与并行校时的入口。
 - 增加[发行前指导书核查清单](docs/release-checklist.md)，记录后续变更对使用步骤的影响。本次仅更新文档。
 
